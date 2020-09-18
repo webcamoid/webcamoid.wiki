@@ -4,8 +4,8 @@ Build from Qt Creator
 =====================
 
 1. Install [Homebrew](https://brew.sh/).
-2. Install the required [dependencies](https://github.com/webcamoid/webcamoid/blob/master/ports/ci/travis/install_deps.sh#L479).
-3. Intall Qt Creator from homebrew (**brew install caskroom/cask/qt-creator**) or from [official releases](http://download.qt.io/official_releases/qtcreator/).
+2. Install the required [dependencies](https://github.com/webcamoid/webcamoid/blob/aee7c193bc5eeeae2cbff96c3ebf88efd7c39140/ports/ci/travis/install_deps.sh#L493).
+3. Intall Qt Creator from homebrew (**brew install caskroom/cask/qt-creator**).
 4. Open *Webcamoid.pro* file with Qt creator.
 5. If this is the first time you used Qt Creator, you probably have not any kit configured to build the project, so go to **Qt Creator > Preferences... > Build & Run > Qt Versions > Add** press ⇧⌘G and write _/usr/local/Cellar/qt_, go into the folder of the Qt version you have installed, then select bin/qmake.
 6. Now go to **Kits**, select the **Desktop kit**, and then configure as follow:
@@ -28,7 +28,7 @@ Build from Qt Creator
 13. In **Build & Run > Run > Command line arguments** add:
   
 ```
--r -p /[path]/webcamoid/libAvKys/Plugins --vcam /[path]/webcamoid/libAvKys/Plugins/VirtualCamera/src/cmio/VirtualCamera
+-r -p /[path]/webcamoid/libAvKys/Plugins
 ```
    
    **Note**: Replace _/[path]_ with the folder where is Webcamoid source code.  
