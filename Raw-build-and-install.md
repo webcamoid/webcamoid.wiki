@@ -1,6 +1,6 @@
 ## Dependencies ##
 
-The main Webcamoid's dependency is Qt, and it can compile without any other dependency although you will miss a lot of features and will probably not work at all. Webcamoid can detect which development libraries you have installed in your system and enable support in build according to it, then you will be able to select which library you want to use at run-time for each task.
+The main Webcamoid's dependency is Qt, and it can compile without any other dependency although you will miss a lot of features and will probably not work at all. Webcamoid can detect which development libraries you have installed in your system and enable support in the build according to it, then you will be able to select which library you want to use at run-time for each task.
 
 * [Qt](https://www.qt.io/) (Qt >= 5.12.0, QtBase, QtDeclarative, QtQuickControls 2, QtSvg)
 
@@ -14,12 +14,11 @@ The following are operating system targeting dependencies.
 
 **Mac**
 
-* Xcode Command Line Tools (_xcode-select --install_ from a terminal)
+* [Xcode Command Line Tools](https://developer.apple.com/xcode/) (_xcode-select --install_ from a terminal)
 
 **Windows**
 
-* [Mingw-w64](http://mingw-w64.org/doku.php) >= 4.9.2
-* [Build Tools for Visual Studio](https://www.visualstudio.com/downloads) >= 2015
+* [MSYS2](https://www.msys2.org/)
 
 **Android**
 
@@ -64,9 +63,11 @@ These programs allow user to add and remove the virtual webcam from the UI. Thes
 
 You can build Webcamoid with the following commands:
 
-    qmake-qt5 Webcamoid.pro BUILD_FLAGS_GOES_HERE
+    qmake Webcamoid.pro BUILD_FLAGS_GOES_HERE
     make
     su -c 'make install'
+
+**Note**: These commands are the generic way of compiling Webcamoid, it can differ a lot in each operating system and build environment. Please read the whole documentation for each operating system in the [wiki](https://github.com/webcamoid/webcamoid/wiki).
 
 ## Build flags ##
 
@@ -90,9 +91,7 @@ Webcamoid has a modular design, if you disable some feature during build you can
 - **NOJACK=1**: Disable JACK support at build
 - **NOLIBUVC=1**: Disable libuvc support at build
 - **NOMEDIAFOUNDATION=1**: Disable Microsoft Media Foundation support at build
-- **NOOSS=1**: Disable OSS support at build
 - **NOPULSEAUDIO=1**: Disable PulseAudio support at build
-- **NOQTAUDIO=1**: Disable QAudio support at build
 - **NOV4L2=1**: Disable V4L2 support at build
 - **NOV4LUTILS=1**: Disable V4L-utils support at build
 - **NOWASAPI=1**: Disable WASAPI support at build
@@ -123,7 +122,7 @@ Webcamoid has a modular design, if you disable some feature during build you can
 
 ### Controlling libraries and frameworks paths ###
 
-You can control the paths where Qmake will search for libraries and frameworks by passing the required variables to it. 
+You can control the paths where Qmake will search for libraries and frameworks by passing the required variables to it. These variables usually are not required because [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/) do all the work of detecting the libraries.
 
 __INCLUDES__ variables points to the path where header files are located.
 
