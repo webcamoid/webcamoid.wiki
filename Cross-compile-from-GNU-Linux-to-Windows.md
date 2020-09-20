@@ -5,21 +5,7 @@ This page explain how to setup your build environment if you want to compile Web
 
 ## Installing dependencies ##
 
-Webcamoid uses Martchus' Qt packages for building binaries for Windows, you can find them in AUR or precompiled, [see here](https://github.com/Martchus/PKGBUILDs) for more information. [Here](https://github.com/webcamoid/webcamoid/blob/master/ports/ci/travis/install_deps.sh#L207) you can check all required dependencies.
-
-You also must download the FFmpeg packages from [Zeranoe builds](https://ffmpeg.zeranoe.com/builds/) (FFmpeg from AUR is broken and does not work in Windows), you need **shared** (provide DLLs) and **dev** (provide headers and libs) packages. The recommended file layout for FFmpeg is as follow:
-
-    webcamoid/project_priv/win32/ffmpeg/bin
-    webcamoid/project_priv/win32/ffmpeg/include
-    webcamoid/project_priv/win32/ffmpeg/lib
-
-And for 64 bits:
-
-    webcamoid/project_priv/win64/ffmpeg/bin
-    webcamoid/project_priv/win64/ffmpeg/include
-    webcamoid/project_priv/win64/ffmpeg/lib
-
-You can put FFmpeg packages outside of Webcamoid folder if you want, but remember to adjust your environment according to that.
+Webcamoid uses Martchus' Qt packages for building binaries for Windows, you can find them in AUR or precompiled, [see here](https://github.com/Martchus/PKGBUILDs) for more information. [Here](https://github.com/webcamoid/webcamoid/blob/76222a8691b8b8e7f6a2611e675979a6c0ee3ece/ports/ci/travis/install_deps.sh#L210) you can check all required dependencies.
 
 ## Configuring Qt Creator ##
 
@@ -41,9 +27,7 @@ You can put FFmpeg packages outside of Webcamoid folder if you want, but remembe
 7. Select the MinGW kit you configured just before.
 8. In _Build > Build Steps > Additional arguments_, write  
 
-   PREFIX=/webcamoid FFMPEGINCLUDES=project_priv/win32/ffmpeg/include FFMPEGLIBS=-Lproject_priv/win32/ffmpeg/lib FFMPEGLIBS+=-lavcodec FFMPEGLIBS+=-lavdevice FFMPEGLIBS+=-lavfilter FFMPEGLIBS+=-lavformat FFMPEGLIBS+=-lavutil FFMPEGLIBS+=-lpostproc FFMPEGLIBS+=-lswresample FFMPEGLIBS+=-lswscale.
-
-   Adjust the paths according to the paths of FFmpeg packages.
+   PREFIX=/webcamoid
 
 ## Running Webcamoid in Wine ##
 
