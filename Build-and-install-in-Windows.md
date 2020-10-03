@@ -4,8 +4,8 @@ Build from Qt Creator
 =====================
 
 1. Install [MSYS2](https://www.msys2.org/).
-2. Install the required [dependencies](https://github.com/webcamoid/webcamoid/blob/aee7c193bc5eeeae2cbff96c3ebf88efd7c39140/ports/ci/appveyor/install_deps.sh#L40).
-3. Intall Qt Creator from homebrew (**pacman -S mingw-w64-qt-creator**).
+2. Install the required [dependencies](https://github.com/webcamoid/webcamoid/blob/7f1cb129b36e5dd1a9284e3b5682f9841caad1a6/ports/ci/appveyor/install_deps.sh#L36).
+3. Intall Qt Creator from homebrew (```pacman -S mingw-w64-x86_64-qt-creator``` or ```pacman -S mingw-w64-i686-qt-creator```).
 4. Open *Webcamoid.pro* file with Qt creator.
 5. Go to **Projects** tab. 
 6. This step is optional but may be useful.  
