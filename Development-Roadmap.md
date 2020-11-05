@@ -12,6 +12,12 @@ Make Webcamoid work in Android. It must be available in F-Droid (free) and Play 
 
 Current GUI doesn't play well with mobile and small screens at all and it's outdated anyways. This is a big requirement for Android port. [Ongoing](https://github.com/webcamoid/webcamoid/issues/216)
 
+## Webcamoid 10.0.0
+
+### WebApp UI
+
+I don't promise anything, I'm just putting this option on the board. Thoughts?
+
 ### Add a new control area on top of frame
 
 Allow plugins to put user controls (buttons, sliders, comboboxes, etc.) on top of the frame. This can be used to create draw plugins and plugins depending on visual cues relative to the frame.
