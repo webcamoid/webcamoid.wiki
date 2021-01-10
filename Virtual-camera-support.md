@@ -38,7 +38,7 @@ Following compatibility table is based on tests made with development version:
         <tr><td>QtCAM</td><td>:green_heart:</td><td>:green_heart:</td><td></td></tr>
         <tr><td>qv4l2</td><td>:green_heart:</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Skype</td><td>:green_heart:</td><td>:green_heart:</td><td></td></tr>
-        <tr><td>VirtualBox</td><td>:green_heart:</td><td>:heart:</td><td><b>akvcam</b>: Picture get corrupted, or the program get stuck</td></tr>
+        <tr><td>VirtualBox</td><td>:green_heart:</td><td>:green_heart:</td><td></td></tr>
         <tr><td>VLC</td><td>:green_heart:</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Wine native</td><td>:green_heart:</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Wine DirectShow</td><td>:green_heart:</td><td>:green_heart:</td><td>Virtual camera for Windows works for other Windows apps in Wine, based on <b>Webcamoid 8.5.0</b> tests</td></tr>
