@@ -76,28 +76,43 @@ You can build Webcamoid with the following commands:
 
 ### General build options ###
 
-- **BUILDDOCS=1**: Build documentation files **STUB**
-- **INSTALLDEVHEADERS=1**: Install development headers **API IS UNSTABLE**
-- **STATIC_BUILD=1**: Build Webcamoid statically **EXPERIMENTAL**
+- **DAILY_BUILD=OFF**: Mark this as a daily build
+- **EXTRA_SUDOER_TOOL_DIR=""**: Additional sudoer tool search directory
+- **UPDATE_TRANSLATIONS=OFF**: Update translations when building
 
 ### Disable features ###
 
 Webcamoid has a modular design, if you disable some feature during build you can build it later without rebuilding the entire project again, just building the required submodule.
 
-- **NOALSA=1**: Disable ALSA support at build
-- **NOAVFOUNDATION=1**: Disable AVFoundation support at build
-- **NOCOREAUDIO=1**: Disable CoreAudio support at build
-- **NOCOREMEDIAIO=1**: Disable Mac virtual camera support at build
-- **NODSHOW=1**: Disable DirectShow support at build
-- **NOFFMPEG=1**: Disable FFmpeg support at build
-- **NOGSTREAMER=1**: Disable GStreamer support at build
-- **NOJACK=1**: Disable JACK support at build
-- **NOLIBUVC=1**: Disable libuvc support at build
-- **NOMEDIAFOUNDATION=1**: Disable Microsoft Media Foundation support at build
-- **NOPULSEAUDIO=1**: Disable PulseAudio support at build
-- **NOV4L2=1**: Disable V4L2 support at build
-- **NOV4LUTILS=1**: Disable V4L-utils support at build
-- **NOWASAPI=1**: Disable WASAPI support at build
-- **NOVCAM=1**: Disable virtual camera support
-- **NOVIDEOEFFECTS=1**: No build video effects
-- **NOLRELEASE=1**: No rebuild translations
+- **NOALSA=OFF**: Disable ALSA support
+- **NOAVFOUNDATION=OFF**: Disable AVFoundation support
+- **NOCOREAUDIO=OFF**: Disable Core Audio support
+- **NOCOREMEDIAIO=OFF**: Disable CoreMediaIO support
+- **NODSHOW=OFF**: Disable DirectShow support
+- **NOFFMPEG=OFF**: Disable FFmpeg support
+- **NOGSTREAMER=OFF**: Disable GStreamer support
+- **NOJACK=OFF**: Disable JACK support
+- **NOLIBAVDEVICE=OFF**: Disable libavdevice support in FFmpeg
+- **NOLIBUVC=OFF**: Disable libuvc  support
+- **NOMEDIAFOUNDATION=OFF**: Disable Microsoft Media Foundation support
+- **NONDKAUDIO=OFF**: Disable Android NDK Audio support
+- **NONDKCAMERA=OFF**: Disable Android NDK Camera support
+- **NONDKMEDIA=OFF**: Disable Android NDK Media support
+- **NOOPENSL=OFF**: Disable OpenSL ES support
+- **NOPIPEWIRE=OFF**: Disable Pipewire support
+- **NOPULSEAUDIO=OFF**: Disable PulseAudio support
+- **NOV4L2=OFF**: Disable V4L2 support
+- **NOV4LUTILS=OFF**: Disable V4l-utils support
+- **NOVIDEOEFFECTS=OFF**: No build video effects
+- **NOVLC=OFF**: Disable VLC support
+- **NOWASAPI=OFF**: Disable WASAPI support
+
+### Plugins specific options ###
+
+- **GST_PLUGINS_PATH**: GStreamer plugins search path
+- **GST_PLUGINS_SCANNER_PATH**: GStreamer plugins scanner utility path
+- **PIPEWIRE_MODULES_PATH**: PipeWire modules search path
+- **PIPEWIRE_SPA_PLUGINS_PATH**: PipeWire SPA plugins search path
+- **VLC_INSTALL_PATH=""**: The path where VLC is installed
+- **VLC_PLUGINS_PATH**: VLC plugins search path
+
