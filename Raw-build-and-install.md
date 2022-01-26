@@ -2,7 +2,10 @@
 
 The main Webcamoid's dependency is Qt, and it can compile without any other dependency although you will miss a lot of features and will probably not work at all. Webcamoid can detect which development libraries you have installed in your system and enable support in the build according to it, then you will be able to select which library you want to use at run-time for each task.
 
-* [Qt](https://www.qt.io/) (Qt >= 5.12.0, QtBase, QtDeclarative, QtQuickControls 2, QtSvg)
+**General dependencies**
+
+* [Qt](https://www.qt.io/) >= 5.15.x (QtBase, QtDeclarative, QtQuickControls 2, QtSvg)
+* [CMake](https://cmake.org/) >= 3.16
 
 The following are operating system targeting dependencies.
 
@@ -11,10 +14,11 @@ The following are operating system targeting dependencies.
 * [linux-api-headers](http://www.gnu.org/software/libc) >= 3.6.x
 * [akvcam](https://github.com/webcamoid/akvcam) (Optional recommended for virtual camera support, not required for build)
 * [v4l2loopback](https://github.com/umlaeute/v4l2loopback) (Optional for virtual camera support, not required for build)
+* [PipeWire](https://pipewire.org/) >= 0.3.x (Optional for screen capture in Wayland)
 
 **Mac**
 
-* [Xcode Command Line Tools](https://developer.apple.com/xcode/) (_xcode-select --install_ from a terminal)
+* [Xcode Command Line Tools](https://developer.apple.com/xcode/) (```xcode-select --install``` from a terminal)
 
 **Windows**
 
@@ -24,14 +28,14 @@ The following are operating system targeting dependencies.
 
 * [OpenJDK](https://openjdk.java.net/) == 8
 * [Android SDK](https://developer.android.com/studio) (Command line tools)
-* [Android NDK](https://developer.android.com/ndk/downloads) >= r19c
-* Android platform >= 23
+* [Android NDK](https://developer.android.com/ndk/downloads) >= r22b
+* Android platform >= 24
 
 You need at least one library for each category.
 
 **Codec frameworks**
 
-* [FFmpeg](http://ffmpeg.org/) >= 3.4 (*recommended*)
+* [FFmpeg](http://ffmpeg.org/) >= 4.2 (*recommended*)
 * [GStreamer](http://gstreamer.freedesktop.org/) >= 1.6
 
 **Audio playback**
@@ -39,6 +43,10 @@ You need at least one library for each category.
 * [libpulse](http://www.freedesktop.org/wiki/Software/PulseAudio) (*recommended*)
 * [ALSA](http://www.alsa-project.org/main/index.php/Main_Page)
 * [JACK Audio Connection Kit](http://www.jackaudio.org/)
+
+**Video playback**
+
+* [libVLC](https://www.videolan.org/vlc/libvlc.html) (*recommended*)
 
 **Video capture**
 
@@ -52,20 +60,15 @@ This libraries are optional but extends functionalities for video capture.
 These programs allow user to add and remove the virtual webcam from the UI. These programs are not required for build.
 
 * [pkexec](https://www.freedesktop.org/wiki/Software/polkit/)
-* [kdesu](https://www.kde.org/workspaces/plasmadesktop/)
-* [gksu](http://www.nongnu.org/gksu/index.html)
-* [kdesudo](https://launchpad.net/kdesudo)
-* [gtksu](https://github.com/KeithDHedger/GtkSu)
-* [ktsuss](https://github.com/nomius/ktsuss)
-* [beesu](https://koji.fedoraproject.org/koji/packageinfo?packageID=7613)
 
 ## Build and install ##
 
 You can build Webcamoid with the following commands:
 
-    qmake Webcamoid.pro BUILD_FLAGS_GOES_HERE
-    make
-    su -c 'make install'
+    cd webcamoid
+    cmake -S . -B webcamoid-build BUILD_FLAGS_GOES_HERE
+    cmake --build webcamoid-build --parallel 4
+    cmake --install webcamoid-build
 
 **Note**: These commands are the generic way of compiling Webcamoid, it can differ a lot in each operating system and build environment. Please read the whole documentation for each operating system in the [wiki](https://github.com/webcamoid/webcamoid/wiki).
 
@@ -98,78 +101,3 @@ Webcamoid has a modular design, if you disable some feature during build you can
 - **NOVCAM=1**: Disable virtual camera support
 - **NOVIDEOEFFECTS=1**: No build video effects
 - **NOLRELEASE=1**: No rebuild translations
-- **VIRTUALCAMERAONLY=1**: Only build virtual camera components. This option is used with _webcamoid/libAvKys/Plugins/VirtualCamera/VirtualCamera.pro_, no other parts are required to build if you enabled this option.
-
-### Install paths ###
-
-- **PREFIX**: Architecture-independent files (linux: */usr*, windows: *C:\\Program Files\Webcamoid*)
-- **EXECPREFIX**: Architecture-dependent files (*PREFIX*)
-- **BINDIR**: User executables (*EXECPREFIX/bin*)
-- **SBINDIR**: System admin executables (*EXECPREFIX/sbin*)
-- **LIBEXECDIR**: Program executables (*EXECPREFIX/libexec*)
-- **DATAROOTDIR**: Canonincal read-only architecture-independent data (*PREFIX/share*)
-- **DATDIR**: Read-only architecture-independent data (*DATAROOTDIR/webcamoid*)
-- **SYSCONFDIR**: Read-only single-machine data (*PREFIX/etc*)
-- **SHAREDSTATEDIR**: Modifiable architecture-independent data (*PREFIX/com*)
-- **LOCALSTATEDIR**: Modifiable single-machine data (*PREFIX/var*)
-- **INCLUDEDIR**: C header files (*PREFIX/include*)
-- **DOCDIR**: Documentation files (*DATAROOTDIR/doc/webcamoid*)
-- **LIBDIR**: Object code libraries (*EXECPREFIX/lib*)
-- **INSTALLQMLDIR**: Path where Qml files will be installed (*LIBDIR/qt/qml*)
-- **LOCALEDIR**: Translations files (*DATAROOTDIR/locale*)
-- **MANDIR**: Man documentation (*DATAROOTDIR/man*)
-- **LICENSEDIR**: License files (*DATAROOTDIR/licenses/webcamoid*)
-
-### Controlling libraries and frameworks paths ###
-
-You can control the paths where Qmake will search for libraries and frameworks by passing the required variables to it. These variables usually are not required because [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/) do all the work of detecting the libraries.
-
-__INCLUDES__ variables points to the path where header files are located.
-
-__LIBS__ variables controls the way the linker will link a binary file to a library or framework. Setting __LIBS__ disables pkg-config auto-detection.
-
-Following is the table with available variables for each library:
-
-<table>
-    <thead>
-        <tr><th>LibraryFramework</th><th>Headers</th><th>Libraries</th><th>Example</th></tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>FFmpeg</td><td>FFMPEGINCLUDES</td><td>FFMPEGLIBS</td>
-            <td>
-                FFMPEGINCLUDES=/opt/ffmpeg/include
-                <br />
-                <br />
-                FFMPEGLIBS=-L/opt/ffmpeg/lib FFMPEGLIBS+=-lavformat FFMPEGLIBS+=-lavcodec
-            </td>
-        </tr>
-        <tr>
-            <td>GStreamer</td><td>GSTREAMERINCLUDES</td><td>GSTREAMERLIBS</td>
-            <td>
-                GSTREAMERINCLUDES=/opt/gstreamer/include
-                <br />
-                <br />
-                GSTREAMERLIBS=-L/opt/gstreamer/lib GSTREAMERLIBS+=-lgstaudio GSTREAMERLIBS+=-lgstvideo
-            </td>
-        </tr>
-        <tr>
-            <td>libusb</td><td>LIBUSBINCLUDES</td><td>LIBUSBLIBS</td>
-            <td>
-                LIBUSBINCLUDES=/opt/libusb/include
-                <br />
-                <br />
-                LIBUSBLIBS=-L/opt/libusb/lib LIBUSBLIBS+=-lusb
-            </td>
-        </tr>
-        <tr>
-            <td>libuvc</td><td>LIBUVCINCLUDES</td><td>LIBUVCLIBS</td>
-            <td>
-                LIBUVCINCLUDES=/opt/libuvc/include
-                <br />
-                <br />
-                LIBUVCLIBS=-L/opt/libuvc/lib LIBUVCLIBS+=-luvc
-            </td>
-        </tr>
-    </tbody>
-</table>
