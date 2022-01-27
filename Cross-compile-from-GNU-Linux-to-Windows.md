@@ -1,50 +1,45 @@
 This page explain how to setup your build environment if you want to compile Webcamoid for Windows or Wine while working in GNU/Linux.
 
-**NOTE 1:** These instructions are focused in Arch Linux since I did not found an equivalent setup for other distros.  
-**NOTE 2:** I will assume you already have installed Qt and Qt Creator in your system.
+**NOTE:** These instructions are focused in Arch Linux since I did not found an equivalent setup for other distros.  
 
 ## Installing dependencies ##
 
-Webcamoid uses Martchus' Qt packages for building binaries for Windows, you can find them in AUR or precompiled, [see here](https://github.com/Martchus/PKGBUILDs) for more information. [Here](https://github.com/webcamoid/webcamoid/blob/76222a8691b8b8e7f6a2611e675979a6c0ee3ece/ports/ci/travis/install_deps.sh#L210) you can check all required dependencies.
+Webcamoid uses Martchus' Qt packages for building binaries for Windows, you can find them in AUR or precompiled, [see here](https://github.com/Martchus/PKGBUILDs) for more information. [Here](https://github.com/webcamoid/webcamoid/blob/8cede577b78b8c4ef90bfbc0a4053dea13875ac4/ports/ci/linux-mingw/install_deps.sh#L52) you can check all required dependencies.
 
-## Configuring Qt Creator ##
+Build and install from command line
+===================================
 
-1. Open Qt Creator and go to menu _Tools > Options > Kits_.
-2. In **Qt Versions**, Press **Add** and select _/usr/i686-w64-mingw32/lib/qt/bin/qmake_ and _/usr/x86_64-w64-mingw32/lib/qt/bin/qmake_, and in **Version name** put **Qt %{Qt:Version} in PATH (lib, MinGW i686)** and **Qt %{Qt:Version} in PATH (lib, MinGW x86_64)** respectively.
-3. In **Compilers**,  Press **Add MinGW** and select 
+You can build and install Webcamoid as follows:
 
-   C++: _/usr/bin/i686-w64-mingw32-g++_ and _/usr/bin/x86_64-w64-mingw32-g++_  
-   C: _/usr/bin/i686-w64-mingw32-gcc_ and _/usr/bin/x86_64-w64-mingw32-gcc_  
-4. In **Debuggers**, Press **Add** and select _/usr/bin/i686-w64-mingw32-gdb_ and  _/usr/bin/x86_64-w64-mingw32-gdb_.
-5. In **Kits**, Press **Add** and fill the fields as:
-  
-   **Name**: Desktop Qt %{Qt:Version} %{Compiler:Name}  
-   **Device type**: Desktop  
-   **Compiler C/C++**: MinGW  
-   **Debugger**: MinGW GDB  
-   **Qt version**: the MinGW Qt version you configured just before  
-6. With Webcamoid project open, go to **Projects** tab.
-7. Select the MinGW kit you configured just before.
-8. In _Build > Build Steps > Additional arguments_, write  
+```
+mkdir webcamoid-build
+cmake \
+    -S webcamoid \
+    -B webcamoid-build \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_INSTALL_PREFIX="${PWD}/webcamoid-bin" \
+    -DQT_QMAKE_EXECUTABLE="/usr/${TARGET_ARCH}-w64-mingw32/lib/qt/bin/qmake" \
+    -DCMAKE_C_COMPILER="${TARGET_ARCH}-w64-mingw32-gcc" \
+    -DCMAKE_CXX_COMPILER="${TARGET_ARCH}-w64-mingw32-g++" 
+make -C webcamoid-build -j4
+make -C webcamoid-build install
+```
 
-   PREFIX=/webcamoid
+Where **TARGET_ARCH** can be either **x86_64** or **i686**. You can also replace **gcc** and use **clang** instead.  
+Also you can check CMake documentation [here](https://cmake.org/cmake/help/latest/manual/cmake.1.html) and [here](https://cmake.org/runningcmake/) if you have any doubt.
 
 ## Running Webcamoid in Wine ##
 
-Now you must create a _webcamoid/project_priv/win32/webcamoid.bat_ file so you can launch Webcamoid in Wine from Qt Creator, the contents of the launcher is as follow:
+Create a _webcamoid.bat_ with the following contents:
 
-    SET PATH=%cd%\libAvKys\Lib;%cd%\project_priv\win32;%cd%\project_priv\win32\ffmpeg\bin;Z:\usr\i686-w64-mingw32\bin;%PATH%
-    StandAlone\webcamoid -r -p "%cd%\libAvKys\Plugins" --vcam "%cd%\libAvKys\Plugins\VirtualCamera\src\dshow\VirtualCamera\AkVirtualCamera.plugin"
+```
+set Path=%cd%\webcamoid-bin\bin;Z:\usr\%TARGET_ARCH%-w64-mingw32\bin;%Path%
+webcamoid
+```
 
-    pause
+**TARGET_ARCH** should be the same as before.  
+And then run Webcamoid with:
 
-Then in Qt Creator:
-
-1. Go to _Projects > Run > Run Settings_.
-2. In **Run configuration** press _Add > Custom Executable_, and fill the fields as:  
-   
-   **Executable**: wineconsole  
-   **Command line argumments**: _project_priv/win32/webcamoid.bat_  
-   **Working directory**: %{buildDir}
-
-Then you will be ready to build, launch and test Webcamoid in MinGW and Wine.
+```
+wineconsole webcamoid.bat
+```
