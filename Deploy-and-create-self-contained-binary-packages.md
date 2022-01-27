@@ -9,25 +9,40 @@ This page is for those who already have successfully compiled Webcamoid followin
 
 ## Supported build and target systems ##
 
-- POSIX: This includes GNU/Linux, FreeBSD, and all POSIX compliant systems where you can compile Webcamoid. In GNU/Linux **Portable**, **Installable** and **AppImage** is available. In other systems only the **Portable** is available.
-- POSIX to Windows: This requires MinGW and Wine to have installed in your system. This will create **Portable** and **Installable** packages for Windows.
-- Windows: **Portable** and **Installable** packages are supported.
-- Mac: **Portable** and **Installable** packages are supported.
+- POSIX: This includes GNU/Linux, FreeBSD, and all POSIX compliant systems where you can compile Webcamoid. In GNU/Linux **Portable** (tar.xz), **Installable** (QtIFW) and **AppImage** is available. In other systems only the **Portable** is available.
+- POSIX to Windows: This requires MinGW and Wine to have installed in your system. This will create **Portable** (zip) and **Installable** (NSIS installer) packages for Windows.
+- Windows: **Portable** (zip) and **Installable** (NSIS installer) packages are supported.
+- Mac: **Portable** (dmg) and **Installable** (pkg) packages are supported.
 - Android: Only the **APK** build is supported.
 
 ## Dependencies ##
 
 - [Python 3](https://www.python.org/)
+- [Mingw-w64](https://mingw-w64.org/doku.php) (Windows only)
+- [Wine](https://www.winehq.org/) (When cross-compiling to Windows)
 - [Qt Installer Framework](http://download.qt.io/official_releases/qt-installer-framework/)
-- [Mingw-w64](https://mingw-w64.org/doku.php)
-- [Wine](https://www.winehq.org/)
+- [NSIS](https://nsis.sourceforge.io/Download) (Windows only)
 - [appimagetool](https://github.com/AppImage/AppImageKit) (GNU/Linux only)
 
 ## Deploy ##
 
-Creating the binary packages is as simple as executing the _ports/deploy/deploy.py_ located inside Webcamoid folder.
+First at all clone the Webcamoid deploy tools repository.
 
-    python3 ports/deploy/deploy.py
+```
+git clone https://github.com/webcamoid/DeployTools.git
+```
+
+then run the deploy script as
+
+```
+python3 DeployTools/deploy.py \
+    -d "${INSTALL_PREFIX}" \
+    -c "${BUILD_PATH}/package_info.conf" \
+    -o "${PACKAGES_DIR}"
+```
+
+The **INSTALL_PREFIX** variable is the path where the binaries files are copied when running the ```make install``` (or similar) command. **BUILD_PATH** is the folder created when building Webcamoid. **PACKAGES_DIR** is where you want your packages to be saved.  
+If you have any doubt you can guide your self with all available deploy examples located at _webcamoid/ports/ci/build_target/deploy.*_, [here](https://github.com/webcamoid/webcamoid/tree/master/ports/ci).
 
 ## Platform notes ##
 
@@ -36,35 +51,3 @@ From POSIX to Windows deploy, the deploy script will search for dependencies in 
 For Mac users, the deploy script may be able to work with both official Qt releases and Homebrew.  
 For Window users, the deploy script may be able to work with both official Qt releases and MSYS2.  
 The Android APK build has only be tested in GNU/Linux host, it may work in other operating system with a few modifications.
-
-## Deploy flags ##
-
-Following environment variables are supported:
-
-### Global flags ###
-
-- **PATH**: List of colon or semi-colon (Windows) separated list of paths to search for binaries. System wide environment variable.
-- **QMAKE_PATH**: Path to Qmake executable.
-- **BINARYCREATOR**: Path to Qt Installer framework's binarycreator executable.
-- **BUILD_PATH**: If you have enabled shadow build, use this variable to indicate where is located the binary folder.
-
-### POSIX ###
-
-- **LD_LIBRARY_PATH**: List of colon separated list of paths to search for libraries. System wide environment variable.
-- **APPIMAGETOOL**: Path to AppImage's imagetool executable.
-
-### Mac ###
-
-- **DYLD_LIBRARY_PATH**: List of colon separated list of paths to search for libraries. System wide environment variable.
-- **DYLD_FRAMEWORK_PATH**: List of colon separated list of paths to search for Frameworks. System wide environment variable.
-
-### Windows ###
-
-- **MAKE_PATH**: Path to make executable.
-- **INSTALL_PREFIX**: Path where binary files will be installed when running _make install_.
-
-### Android ###
-
-- **KEYSTORE_PATH**: Indicate where is located the keystore file used to sign the APK.
-- **PACKAGES_PREPARE_ONLY**: when this variable is set to **1* won't create the APK,instead it will only solve the CPU architecture dependent libraries so it can be later used in package merging.
-- **PACKAGES_MERGE**: Colon separated list of build paths that will be used to scan the CPU architecture dependent libraries so it can be copied to the current package. The resulting APK will be able to run in all targets supported by those architectures.
