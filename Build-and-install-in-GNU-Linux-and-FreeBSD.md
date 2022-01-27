@@ -12,8 +12,8 @@ Dependencies for software development in GNU/Linux can be really hard to manage 
 - **OpenSUSE**: [check this](https://github.com/webcamoid/webcamoid/blob/8cede577b78b8c4ef90bfbc0a4053dea13875ac4/ports/ci/linux-opensuse/install_deps.sh#L91)  
 - **FreeBSD**: [check this](https://github.com/webcamoid/webcamoid/blob/8cede577b78b8c4ef90bfbc0a4053dea13875ac4/ports/ci/cirrus/install_deps.sh#L22)
 
-Build from command line
-=======================
+Build and install from command line
+===================================
 
 You can build and install Webcamoid as follows:
 
