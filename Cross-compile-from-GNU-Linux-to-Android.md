@@ -218,5 +218,5 @@ python3 DeployTools/deploy.py \
     -c "webcamoid-build/package_info.conf" \
     -c "webcamoid-build/package_info_android.conf" \
     -c "${PWD}/package_info_sdkbt.conf" \
-    -o "webcamoid-packages"
+    -o webcamoid-packages
 ```
