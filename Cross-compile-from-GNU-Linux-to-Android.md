@@ -133,4 +133,90 @@ aqt install-qt linux android "${QTVER_ANDROID}" android -O "${PWD}/Qt"
 
 ## Building Webcamoid ##
 
+```
+QTVER_ANDROID=5.15.2
+#export TARGET_ARCH=armeabi-v7a
+export TARGET_ARCH=arm64-v8a
+#export TARGET_ARCH=x86
+#export TARGET_ARCH=x86_64
+export ANDROID_PLATFORM=24
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed 's:bin/java::')
+export ANDROID_HOME="${PWD}/android-sdk"
+export ANDROID_NDK="${PWD}/android-ndk"
+export ANDROID_NDK_HOME=${ANDROID_NDK}
+export ANDROID_NDK_HOST=linux-x86_64
+export ANDROID_NDK_PLATFORM=android-${ANDROID_PLATFORM}
+export ANDROID_NDK_ROOT=${ANDROID_NDK}
+export ANDROID_SDK_ROOT=${ANDROID_HOME}
+export PATH="${JAVA_HOME}/bin/java:${PATH}"
+export PATH="$PATH:${ANDROID_HOME}/tools:${ANDROID_HOME}/tools/bin"
+export PATH="${PATH}:${ANDROID_HOME}/platform-tools"
+export PATH="${PATH}:${ANDROID_HOME}/emulator"
+export PATH="${PATH}:${ANDROID_NDK}"
+export PATH="${PWD}/Qt/${QTVER_ANDROID}/android/bin:${PATH}"
+
+mkdir -p webcamoid-build
+cmake \
+    -S webcamoid \
+    -B webcamoid-build \
+    -G Ninja \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_C_COMPILER="${ANDROID_NDK}/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" \
+    -DCMAKE_CXX_COMPILER="${ANDROID_NDK}/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++" \
+    -DANDROID_NATIVE_API_LEVEL="${ANDROID_PLATFORM}" \
+    -DANDROID_PLATFORM="${ANDROID_PLATFORM}" \
+    -DANDROID_NDK="${ANDROID_NDK}" \
+    -DCMAKE_TOOLCHAIN_FILE="${ANDROID_NDK}/build/cmake/android.toolchain.cmake" \
+    -DANDROID_ABI="${TARGET_ARCH}" \
+    -DANDROID_STL=c++_shared \
+    -DCMAKE_FIND_ROOT_PATH="$(qmake -query QT_INSTALL_PREFIX)" \
+    -DANDROID_SDK="${ANDROID_HOME}"
+cmake --build webcamoid-build --parallel 4
+```
+
 ## Building the APK ##
+
+First at all clone the Webcamoid deploy tools repository.
+
+```
+git clone https://github.com/webcamoid/DeployTools.git
+```
+
+then run the deploy script as
+
+```
+QTVER_ANDROID=5.15.2
+#export TARGET_ARCH=armeabi-v7a
+export TARGET_ARCH=arm64-v8a
+#export TARGET_ARCH=x86
+#export TARGET_ARCH=x86_64
+export ANDROID_PLATFORM=24
+export ANDROID_BUILD_TOOLS_VERSION=28.0.3
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed 's:bin/java::')
+export ANDROID_HOME="${PWD}/android-sdk"
+export ANDROID_NDK="${PWD}/android-ndk"
+export ANDROID_NDK_HOME=${ANDROID_NDK}
+export ANDROID_NDK_HOST=linux-x86_64
+export ANDROID_NDK_PLATFORM=android-${ANDROID_PLATFORM}
+export ANDROID_NDK_ROOT=${ANDROID_NDK}
+export ANDROID_SDK_ROOT=${ANDROID_HOME}
+export PATH="${JAVA_HOME}/bin/java:${PATH}"
+export PATH="$PATH:${ANDROID_HOME}/tools:${ANDROID_HOME}/tools/bin"
+export PATH="${PATH}:${ANDROID_HOME}/platform-tools"
+export PATH="${PATH}:${ANDROID_HOME}/emulator"
+export PATH="${PATH}:${ANDROID_NDK}"
+export PATH="${PWD}/Qt/${QTVER_ANDROID}/android/bin:${PATH}"
+export KEYSTORE_PATH="${PWD}/keystores/debug.keystore"
+
+cat << EOF > package_info_sdkbt.conf
+[System]
+sdkBuildToolsRevision = ${ANDROID_BUILD_TOOLS_VERSION}
+EOF
+
+python3 DeployTools/deploy.py \
+    -d "webcamoid-build/android-build" \
+    -c "webcamoid-build/package_info.conf" \
+    -c "webcamoid-build/package_info_android.conf" \
+    -c "${PWD}/package_info_sdkbt.conf" \
+    -o "webcamoid-packages"
+```
