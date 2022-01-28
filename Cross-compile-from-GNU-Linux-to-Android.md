@@ -17,7 +17,7 @@ sudo pacman -S \
     python-pip
 ```
 
-### Debian and Ubuntu
+### Debian/Ubuntu
 
 ```
 sudo apt-get install \
