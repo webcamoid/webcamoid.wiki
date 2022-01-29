@@ -116,3 +116,6 @@ Webcamoid has a modular design, if you disable some feature during build you can
 - **VLC_INSTALL_PATH=""**: The path where VLC is installed
 - **VLC_PLUGINS_PATH**: VLC plugins search path
 
+## Build from an IDE
+
+You can build and develop Webcamoid using any IDE supporting CMake, you can check the links for available IDEs [here](https://en.wikipedia.org/wiki/CMake) and [here](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#C/C++).
