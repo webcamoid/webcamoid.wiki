@@ -1,16 +1,15 @@
 This is a list of what is considered more or less high priority in the project, and things that are in progress right now. The numbers of features in each release are intended to comply with short (or shortest as possible) development cycles.
 
-## Webcamoid 9.0.0
+## Webcamoid 9.1.0
 
-The much expected platform limits breaking release.
-
-### Android port
-
-Make Webcamoid work in Android. It must be available in F-Droid (free) and Play Store (donation pay, and free + ads). [Ongoing](https://github.com/webcamoid/webcamoid/issues/169)
-
-### New GUI
-
-Current GUI doesn't play well with mobile and small screens at all and it's outdated anyways. This is a big requirement for Android port. [Ongoing](https://github.com/webcamoid/webcamoid/issues/216)
+- Upgrade to Qt6 ([issue #470](https://github.com/webcamoid/webcamoid/issues/470))
+- Make Webcamoid work in Android. It must be available in F-Droid. Android port was not released with 9.0.0 because it was still buggy. ([issue #169](https://github.com/webcamoid/webcamoid/issues/169))
+- Stop the effect when it's too slow ([issue #488](https://github.com/webcamoid/webcamoid/issues/488))
+- Still image as an input ([issue #438](https://github.com/webcamoid/webcamoid/issues/438))
+- Feature wish: Stream only a Window, or special region from the screen. ([issue #381](https://github.com/webcamoid/webcamoid/issues/381))
+- Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
+- Make UI accessible to screen readers ([issue #211](https://github.com/webcamoid/webcamoid/issues/211))
+- Add Flatpak support ([issue #204](https://github.com/webcamoid/webcamoid/issues/204))
 
 ## Webcamoid 10.0.0
 
