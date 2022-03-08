@@ -10,7 +10,7 @@ This is a list of what is considered more or less high priority in the project, 
 - Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
 - Make UI accessible to screen readers ([issue #211](https://github.com/webcamoid/webcamoid/issues/211))
 - Add Flatpak support ([issue #204](https://github.com/webcamoid/webcamoid/issues/204))
-- Make Webcamoid work in single instance mode only.
+- Make Webcamoid work in single instance mode only. :heavy_check_mark: 
 
 ## Webcamoid 10.0.0
 
