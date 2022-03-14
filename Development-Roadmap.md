@@ -9,7 +9,7 @@ This is a list of what is considered more or less high priority in the project, 
 - Stream only a Window, or special region from the screen. ([issue #381](https://github.com/webcamoid/webcamoid/issues/381))
 - Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
 - Make UI accessible to screen readers ([issue #211](https://github.com/webcamoid/webcamoid/issues/211))
-- Add Flatpak support ([issue #204](https://github.com/webcamoid/webcamoid/issues/204))
+- Add Flatpak support ([issue #204](https://github.com/webcamoid/webcamoid/issues/204)) :heavy_check_mark: 
 - Make Webcamoid work in single instance mode only. :heavy_check_mark: 
 
 ## Webcamoid 10.0.0
