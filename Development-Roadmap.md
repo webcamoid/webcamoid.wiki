@@ -8,7 +8,7 @@ This is a list of what is considered more or less high priority in the project, 
 - Still image as an input ([issue #438](https://github.com/webcamoid/webcamoid/issues/438)) :heavy_check_mark: 
 - Stream only a Window, or special region from the screen. ([issue #381](https://github.com/webcamoid/webcamoid/issues/381))
 - Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
-- Make UI accessible to screen readers ([issue #211](https://github.com/webcamoid/webcamoid/issues/211))
+- Make UI accessible to screen readers ([issue #211](https://github.com/webcamoid/webcamoid/issues/211)) :heavy_check_mark: 
 - Add Flatpak support ([issue #204](https://github.com/webcamoid/webcamoid/issues/204)) :heavy_check_mark: 
 - Make Webcamoid work in single instance mode only. :heavy_check_mark: 
 
