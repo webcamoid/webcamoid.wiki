@@ -3,7 +3,8 @@ This is a list of what is considered more or less high priority in the project, 
 ## Webcamoid 9.1.0
 
 - Upgrade to Qt6 ([issue #470](https://github.com/webcamoid/webcamoid/issues/470))
-- Make Webcamoid work in Android. It must be available in F-Droid. Android port was not released with 9.0.0 because it was still buggy. ([issue #169](https://github.com/webcamoid/webcamoid/issues/169))
+- Make Webcamoid work in Android. Android port was not released with 9.0.0 because it was still buggy. ([issue #169](https://github.com/webcamoid/webcamoid/issues/169)) :heavy_check_mark: 
+- Upload Webcamoid to F-Droid.
 - Stop the effect when it's too slow ([issue #488](https://github.com/webcamoid/webcamoid/issues/488))
 - Still image as an input ([issue #438](https://github.com/webcamoid/webcamoid/issues/438)) :heavy_check_mark: 
 - Stream only a Window, or special region from the screen. ([issue #381](https://github.com/webcamoid/webcamoid/issues/381))
