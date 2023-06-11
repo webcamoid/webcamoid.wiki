@@ -9,6 +9,7 @@ This is a list of what is considered more or less high priority in the project, 
 - Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
 - PipeWire camera capture.
 - Show mouse cursor when capturing screen.
+- Support virtual camera in FreeBSD.
 
 ## Webcamoid 10.0.0
 
