@@ -2,14 +2,14 @@ This is a list of what is considered more or less high priority in the project, 
 
 ## Webcamoid 9.2.0
 
-- Upgrade to Qt6 ([issue #470](https://github.com/webcamoid/webcamoid/issues/470))
+- Upgrade to Qt6 ([issue #470](https://github.com/webcamoid/webcamoid/issues/470)) :heavy_check_mark: 
 - Upload Webcamoid to F-Droid.
 - Stop the effect when it's too slow ([issue #488](https://github.com/webcamoid/webcamoid/issues/488))
 - Stream only a Window, or special region from the screen. ([issue #381](https://github.com/webcamoid/webcamoid/issues/381))
 - Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
-- PipeWire camera capture.
-- Show mouse cursor when capturing screen.
-- Support virtual camera in FreeBSD.
+- PipeWire camera capture. :heavy_check_mark:
+- Show mouse cursor when capturing screen. :heavy_check_mark:
+- Support virtual camera in FreeBSD. :heavy_check_mark:
 
 ## Webcamoid 10.0.0
 
