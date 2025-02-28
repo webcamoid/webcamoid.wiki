@@ -11,9 +11,8 @@ sudo pacman -S \
     cmake \
     gradle \
     ninja \
-    jdk8-openjdk \
-    jre8-openjdk \
-    jre8-openjdk-headless \
+    jdk17-openjdk \
+    jre17-openjdk-headless \
     python-pip
 ```
 
@@ -24,8 +23,8 @@ sudo apt-get install \
     cmake \
     gradle \
     ninja-build \
-    openjdk-8-jdk \
-    openjdk-8-jre \
+    openjdk-17-jdk \
+    openjdk-17-jre \
     python3-pip
 ```
 
@@ -42,8 +41,8 @@ dnf install \
     cmake \
     gradle \
     ninja-build \
-    java-1.8.0-openjdk \
-    java-1.8.0-openjdk-devel \
+    java-17-openjdk \
+    java-17-openjdk-devel \
     python3-pip
 ```
 
@@ -54,8 +53,8 @@ dnf install \
     cmake \
     gradle \
     ninja \
-    java-1.8.0-openjdk \
-    java-1.8.0-openjdk-devel \
+    java-17-openjdk \
+    java-17-openjdk-devel \
     python3-pip
 ```
 
@@ -66,8 +65,8 @@ zypper in \
     cmake \
     gradle \
     ninja \
-    java-1_8_0-openjdk \
-    java-1_8_0-openjdk-devel \
+    java-17-openjdk \
+    java-17-openjdk-devel \
     python3-pip
 ```
 
@@ -76,7 +75,7 @@ zypper in \
 Installing the Android SDK:
 
 ```
-SDKVER=7583922
+SDKVER=11076708
 wget -c "https://dl.google.com/android/repository/commandlinetools-linux-${SDKVER}_latest.zip"
 mkdir -p android-sdk
 unzip -q -d android-sdk "commandlinetools-linux-${SDKVER}_latest.zip"
@@ -85,7 +84,7 @@ unzip -q -d android-sdk "commandlinetools-linux-${SDKVER}_latest.zip"
 Installing the Android NDK:
 
 ```
-NDKVER=r22b
+NDKVER=r27
 wget -c "https://dl.google.com/android/repository/android-ndk-${NDKVER}-linux-x86_64.zip"
 unzip -q "android-ndk-${NDKVER}-linux-x86_64.zip"
 mv -vf "android-ndk-${NDKVER}" android-ndk
@@ -97,7 +96,7 @@ mv -vf "android-ndk-${NDKVER}" android-ndk
 
 ```
 export ANDROID_PLATFORM=24
-export ANDROID_BUILD_TOOLS_VERSION=28.0.3
+export ANDROID_BUILD_TOOLS_VERSION=34.0.0
 export JAVA_HOME=$(readlink -f /usr/bin/java | sed 's:bin/java::')
 export ANDROID_HOME="${PWD}/android-sdk"
 export ANDROID_NDK="${PWD}/android-ndk"
@@ -114,7 +113,8 @@ sdkmanager \
     --sdk_root="${ANDROID_HOME}" \
     "build-tools;${ANDROID_BUILD_TOOLS_VERSION}" \
     "platform-tools" \
-    "platforms;android-${ANDROID_PLATFORM}" \
+    "platforms;android-${ANDROID_MINIMUM_PLATFORM}" \
+    "platforms;android-${ANDROID_TARGET_PLATFORM}" \
     "tools"
 ```
 
@@ -125,7 +125,7 @@ sdkmanager \
 You can install Android Qt official binaries using [aqtinstall](https://github.com/miurahr/aqtinstall) as follows:
 
 ```
-QTVER_ANDROID=5.15.2
+QTVER_ANDROID=6.7.2
 pip install -U pip
 pip install aqtinstall
 aqt install-qt linux android "${QTVER_ANDROID}" android -O "${PWD}/Qt"
@@ -134,7 +134,7 @@ aqt install-qt linux android "${QTVER_ANDROID}" android -O "${PWD}/Qt"
 ## Building Webcamoid ##
 
 ```
-QTVER_ANDROID=5.15.2
+QTVER_ANDROID=6.7.2
 #export TARGET_ARCH=armeabi-v7a
 export TARGET_ARCH=arm64-v8a
 #export TARGET_ARCH=x86
@@ -185,13 +185,13 @@ git clone https://github.com/webcamoid/DeployTools.git
 then run the deploy script as
 
 ```
-QTVER_ANDROID=5.15.2
+QTVER_ANDROID=6.7.2
 #export TARGET_ARCH=armeabi-v7a
 export TARGET_ARCH=arm64-v8a
 #export TARGET_ARCH=x86
 #export TARGET_ARCH=x86_64
 export ANDROID_PLATFORM=24
-export ANDROID_BUILD_TOOLS_VERSION=28.0.3
+export ANDROID_BUILD_TOOLS_VERSION=34.0.0
 export JAVA_HOME=$(readlink -f /usr/bin/java | sed 's:bin/java::')
 export ANDROID_HOME="${PWD}/android-sdk"
 export ANDROID_NDK="${PWD}/android-ndk"
