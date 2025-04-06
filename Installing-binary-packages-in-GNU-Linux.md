@@ -21,48 +21,48 @@ The portable package have all binaries exposed directly, Just uncompress the fil
 
 Right-click the webcamoid installer and open the file properties.
 
-[![1](img/linux/installer/1.png)](img/linux/installer/1.png)
+[![1](img/install/linux/installer/1.png)](img/install/linux/installer/1.png)
 
 In the file permissions, make the file executable.
 
-[![2](img/linux/installer/2.png)](img/linux/installer/2.png)
+[![2](img/install/linux/installer/2.png)](img/install/linux/installer/2.png)
 
 Click-open the installer file to start the setup dialog, then press **Next**.
 
-[![3](img/linux/installer/3.png)](img/linux/installer/3.png)
+[![3](img/install/linux/installer/3.png)](img/install/linux/installer/3.png)
 
 Select where do you want to install it, or leave it in the default value. Press **next**.
 
-[![4](img/linux/installer/4.png)](img/linux/installer/4.png)
+[![4](img/install/linux/installer/4.png)](img/install/linux/installer/4.png)
 
 Select the **Webcamoid** component and press **Next**.
 
-[![5](img/linux/installer/5.png)](img/linux/installer/5.png)
+[![5](img/install/linux/installer/5.png)](img/install/linux/installer/5.png)
 
 Accept the license and press **Next**.
 
-[![6](img/linux/installer/6.png)](img/linux/installer/6.png)
+[![6](img/install/linux/installer/6.png)](img/install/linux/installer/6.png)
 
 Check that everything is ok and Press **Install**.
 
-[![7](img/linux/installer/7.png)](img/linux/installer/7.png)
+[![7](img/install/linux/installer/7.png)](img/install/linux/installer/7.png)
 
 Wait until Webcamoid is installed.
 
-[![8](img/linux/installer/8.png)](img/linux/installer/8.png)
+[![8](img/install/linux/installer/8.png)](img/install/linux/installer/8.png)
 
 ## AppImage
 
 For opening Webcamoid from the AppImage, go to the file properties.
 
-[![File properties](img/linux/appimage/file_properties.png)](img/linux/appimage/file_properties.png)
+[![File properties](img/install/linux/appimage/file_properties.png)](img/install/linux/appimage/file_properties.png)
 
 Make the file executable, and click-open it.
 
-[![Permissions](img/linux/appimage/permissions.png)](img/linux/appimage/permissions.png)
+[![Permissions](img/install/linux/appimage/permissions.png)](img/install/linux/appimage/permissions.png)
 
 ## Portable
 
 Go to the folder where did you have downloaded Webcamoid, then click-open the ```webcamoid/bin/webcamoid``` file.
 
-[![Executable](img/linux/portable/executable.png)](img/linux/portable/executable.png)
+[![Executable](img/install/linux/portable/executable.png)](img/install/linux/portable/executable.png)
