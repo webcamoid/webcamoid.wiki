@@ -1,5 +1,3 @@
-# Installing Webcamoid in Windows
-
 Webcamoid for Windows provides 3 flavor of binaries: Installer and portable, bellow is explained the difference between them.  
 The portable packages does not integrate with your system, does not create any entry in the menu or anything like that, they are also useful for quick testing.
 
@@ -11,7 +9,7 @@ Is a graphical click-next guided installer.
 
 The portable package have all binaries exposed directly, Just uncompress the files wherever you want, go to ```<Install Path>/bin``` and click-open the ```webcamoid.exe``` file, no install required. Just delete the webcamoid folder for uninstalling
 
-## Installer
+# Installer
 
 Double-click the installer file, select the installer language, and press **Ok**.
 
@@ -45,7 +43,7 @@ Check **Run webcamoid** to run webcamoid right after closing the installer. Pres
 
 [![8](img/install/windows/installer/8.png)](img/install/windows/installer/8.png)
 
-## Portable
+# Portable
 
 Go to the folder where did you have downloaded Webcamoid, then double-click ```webcamoid/bin/webcamoid.exe``` file.
 
