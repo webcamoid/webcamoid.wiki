@@ -1,9 +1,7 @@
-# Configuring the video sources
-
 Webcamoid accepts 3 types of sources: cameras, screen, and multimedia files like pictures and videos. Here is explained how to manage these devices.  
 For configuring the sources go to the **Main menu/Video/Sources** to open the video sources panel.
 
-## Cameras
+# Cameras
 
 The cameras are automatically detected when connected, select the camera to play it.
 
@@ -13,7 +11,7 @@ Press **Configure source** for opening the camera options. Here you can configur
 
 [![Camera options](img/video_devices/cameras/camera_options.png)](img/video_devices/cameras/camera_options.png)
 
-## Screen capture
+# Screen capture
 
 Screens are also detected automatically, select a screen to show it.
 
@@ -23,7 +21,7 @@ You can also configure some basic features like the frame rate and the cursor ca
 
 [![screen_settings](img/video_devices/screen/screen_settings.png)](img/video_devices/screen/screen_settings.png)
 
-## Videos and pictures
+# Videos and pictures
 
 Webcamoid supports a wide range of multimedia formats as a video sources. You can use video files as sources (MP4, Webm, etc.), pictures (JPG, PNG, WebP, GIF, BMP, etc.). Raw live streams are also supported, like for example IP cameras video links. **Youtube, Twitch, Kick, and other streaming platforms links are NOT supported**.  
 For adding a new video source press **Add source**, for adding a file as source select the **File** tab, press **Search** for opening the file selection dialog, select the file that you want to use as source, and **Accept**.  
