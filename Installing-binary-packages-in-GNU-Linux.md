@@ -1,5 +1,3 @@
-# Installing Webcamoid in GNU/Linux
-
 Webcamoid for GNU/Linux provides 3 flavor of binaries: Installer, AppImage, and portable, bellow is explained the difference between them.  
 In all cases you may need to have an up to date distro, preferable not older that 2 years, the exact system requirements are always are explained in the downloads page, the system requirements my change from release to release.  
 Also, none of the flavors requires root privileges, all of theme con be executed as a normal user, and all flavors can be used in conjunction with the system provided Webcamoid version, but is highly recommendable to uninstall it to avoid confusion.  
@@ -17,7 +15,7 @@ Is a portable and self contained binary, give execution permissions, then just c
 
 The portable package have all binaries exposed directly, Just uncompress the files wherever you want, go to ```<Install Path>/bin``` and click-open the ```webcamoid``` file, no install required. Just delete the webcamoid folder for uninstalling
 
-## Installer
+# Installer
 
 Right-click the webcamoid installer and open the file properties.
 
@@ -51,7 +49,7 @@ Wait until Webcamoid is installed.
 
 [![8](img/install/linux/installer/8.png)](img/install/linux/installer/8.png)
 
-## AppImage
+# AppImage
 
 For opening Webcamoid from the AppImage, go to the file properties.
 
@@ -61,7 +59,7 @@ Make the file executable, and click-open it.
 
 [![Permissions](img/install/linux/appimage/permissions.png)](img/install/linux/appimage/permissions.png)
 
-## Portable
+# Portable
 
 Go to the folder where did you have downloaded Webcamoid, then click-open the ```webcamoid/bin/webcamoid``` file.
 
