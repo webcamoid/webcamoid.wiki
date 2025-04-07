@@ -1,9 +1,7 @@
-# Welcome to MkDocs
-
 Webcamoid provides a good number of real-time video effects that you can apply to the video sources.  
 You can open the video effects panel in **Main menu/Effects**.
 
-## Adding effects
+# Adding effects
 
 Press **Add effect** to add a new video effect.
 
@@ -14,7 +12,7 @@ By default, when you select an effect, it will replace the previous one, if you 
 
 [![Effects selection](img/video_effects/effects_selection.png)](img/video_effects/effects_selection.png)
 
-## Configuring the effect
+# Configuring the effect
 
 In the same dialog you will you will find all available options fort he video effect. You can also modify the effect options once applied by pressing it in the effects panel.
 
