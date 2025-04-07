@@ -1,8 +1,6 @@
-# Configuring the plugins
-
 In some cases, Webcamoid may have problems detecting hardware devices, capturing the desktop, video playpback, and others. Other times you may need some features not provided by the current plugins set. Webcamoid provides alternative plugins for many tasks.
 
-## Frameworks and libraries
+# Frameworks and libraries
 
 Go to **Main menu/Preferences/General options** in the **Frameworks and libraries**.
 
