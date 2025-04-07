@@ -1,8 +1,6 @@
-# Recording videos
-
 Webcamoid allows you to record videos in widely supported formats like MP4 and Webm.
 
-## Recording
+# Recording
 
 For entering to the video recording mode, press the recording button (if not already in), then press it to start recording.
 
@@ -16,7 +14,7 @@ Once finished, you will see a preview in the bottom-right corner, you can press 
 
 [![Last video preview](img/recording/last_video.png)](img/recording/last_video.png)
 
-## Configuring the video recording
+# Configuring the video recording
 
 In the context menu you can find the **Video recording setting** you can tweak the recording, the same options are also Available from the **Main menu/Preferences/Video Recording**.  
 Here you can set the path where all the video files will be saved. You can also enable or disable audio recording, the video and the audio quality.
