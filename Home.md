@@ -10,7 +10,18 @@ Welcome to Webcamoid wiki!
 
 ### Usage
 
+* [The user interface](https://github.com/webcamoid/webcamoid/wiki/The-user-interface)
+* [Managing the video devices](https://github.com/webcamoid/webcamoid/wiki/Managing-the-video-devices)
+* [Managing the audio devices](https://github.com/webcamoid/webcamoid/wiki/Managing-the-audio-devices)
+* [Adding video effects](https://github.com/webcamoid/webcamoid/wiki/Adding-video-effects)
+* [Taking photos](https://github.com/webcamoid/webcamoid/wiki/Taking-photos)
+* [Recording videos](https://github.com/webcamoid/webcamoid/wiki/Recording-videos)
+* [Using the virtual camera](https://github.com/webcamoid/webcamoid/wiki/Using-the-virtual-camera)
 * [Virtual camera support](https://github.com/webcamoid/webcamoid/wiki/Virtual-camera-support)
+* [Customizing the user interface](https://github.com/webcamoid/webcamoid/wiki/Customizing-the-user-interface)
+* [Customizing the plugins](https://github.com/webcamoid/webcamoid/wiki/Customizing-the-plugins)
+* [Configuring the updates](https://github.com/webcamoid/webcamoid/wiki/Configuring-the-updates)
+* [Reporting bugs](https://github.com/webcamoid/webcamoid/wiki/Reporting-bugs)
 
 ### Troubleshooting
 
