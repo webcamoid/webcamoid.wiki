@@ -2,7 +2,7 @@ Welcome to Webcamoid wiki!
 
 ## User Guide
 
-### Installing binary packages
+### Installing the binary packages
 
 * [Installing binary packages in GNU-Linux](https://github.com/webcamoid/webcamoid/wiki/Installing-binary-packages-in-GNU-Linux)
 * [Installing binary packages in Windows](https://github.com/webcamoid/webcamoid/wiki/Installing-binary-packages-in-Windows)
