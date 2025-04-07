@@ -1,8 +1,6 @@
-# Webcamoid user interface
-
 In this section you will learn how to use the Webcamoid's user interface and how to get access to all its features. The user interface is the same for desktop (GNU/Linux, Mac, Windows, and others) and mobile (Android) platforms.
 
-## The main interface
+# The main interface
 
 Here you can see the main Webcamoid interface.
 
@@ -14,7 +12,7 @@ Here you can see the main Webcamoid interface.
 4. **Photo shot button**: Press this button for switching to the photo capture mode. When you are at the photo capture mode, press this button to take a photo. Webcamoid is always in photo capture mode on start.
 5. **Camera preview**: On sources playback, you will see here the source preview (camera, desktop, video, etc.).
 
-## The main menu
+# The main menu
 
 Here you can see the main menu.
 
