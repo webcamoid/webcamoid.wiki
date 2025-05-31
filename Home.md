@@ -7,6 +7,7 @@ Welcome to Webcamoid wiki!
 * [Installing binary packages in GNU-Linux](https://github.com/webcamoid/webcamoid/wiki/Installing-binary-packages-in-GNU-Linux)
 * [Installing binary packages in Windows](https://github.com/webcamoid/webcamoid/wiki/Installing-binary-packages-in-Windows)
 * [Installing binary packages in Android](https://github.com/webcamoid/webcamoid/wiki/Installing-binary-packages-in-Android)
+* [Installing binary packages in Mac](https://github.com/webcamoid/webcamoid/wiki/Installing-binary-packages-in-Mac)
 
 ### Usage
 
