@@ -1,25 +1,23 @@
 This is a list of what is considered more or less high priority in the project, and things that are in progress right now. The numbers of features in each release are intended to comply with short (or shortest as possible) development cycles.
 
-## Webcamoid 9.2.0
+## Webcamoid 9.4.0
 
-- Upgrade to Qt6 ([issue #470](https://github.com/webcamoid/webcamoid/issues/470)) :heavy_check_mark: 
-- Upload Webcamoid to F-Droid.
-- Stop the effect when it's too slow ([issue #488](https://github.com/webcamoid/webcamoid/issues/488))
+- Move graphics pipeline to OpenGL/Vulkan.
+- Support simple virtual avatars (PngTuvers like).
+- Support scene modes.
+- Support streaming.
 - Stream only a Window, or special region from the screen. ([issue #381](https://github.com/webcamoid/webcamoid/issues/381))
 - Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
-- PipeWire camera capture. :heavy_check_mark:
-- Show mouse cursor when capturing screen. :heavy_check_mark:
-- Support virtual camera in FreeBSD. :heavy_check_mark:
+
+## Webcamoid 9.3.0
+
+- Upload Webcamoid to Google Play Store. (**In progress**)
 
 ## Webcamoid 10.0.0
 
 ### WebApp UI
 
 I don't promise anything, I'm just putting this option on the board. Thoughts?
-
-### Add a new control area on top of frame
-
-Allow plugins to put user controls (buttons, sliders, comboboxes, etc.) on top of the frame. This can be used to create draw plugins and plugins depending on visual cues relative to the frame.
 
 ### Scripted plugins (aka Add-ons)
 
