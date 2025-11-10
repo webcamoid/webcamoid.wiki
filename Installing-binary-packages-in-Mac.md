@@ -14,4 +14,6 @@ then install Webcamoid with
 
 ```sudo installer -pkg webcamoid-installer-mac-*.pkg -target /```
 
-Webcamoid is installed in your /Applications folder.
+Webcamoid is installed in your /Applications folder. You can then run Webcamoid as:
+
+```/Applications/Webcamoid/Webcamoid.app/Contents/MacOS/Webcamoid```
