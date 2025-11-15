@@ -1,4 +1,9 @@
-This is a list of what is considered more or less high priority in the project, and things that are in progress right now. The numbers of features in each release are intended to comply with short (or shortest as possible) development cycles.
+This is a list of what is considered more or less high priority in the project, and things that are in progress right now. The numbers of features in each release are intended to comply with short (or shortest as possible) development cycles.  
+**NOTE:** The road map may change in between, so not all features are guaranteed to be implemented, or all bugs to be fixed, take this just as a wish list.
+
+## Webcamoid 9.3.0
+
+- Upload Webcamoid to Google Play Store. (**In progress**)
 
 ## Webcamoid 9.4.0
 
@@ -8,10 +13,6 @@ This is a list of what is considered more or less high priority in the project, 
 - Support streaming.
 - Stream only a Window, or special region from the screen. ([issue #381](https://github.com/webcamoid/webcamoid/issues/381))
 - Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
-
-## Webcamoid 9.3.0
-
-- Upload Webcamoid to Google Play Store. (**In progress**)
 
 ## Webcamoid 10.0.0
 
