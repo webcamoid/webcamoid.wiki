@@ -12,7 +12,7 @@ This is a list of what is considered more or less high priority in the project, 
 - Support scene modes.
 - Support streaming.
 - Stream only a Window, or special region from the screen. ([issue #381](https://github.com/webcamoid/webcamoid/issues/381))
-- Virtual backgrounds ([issue #470](https://github.com/webcamoid/webcamoid/issues/250))
+- Virtual backgrounds ([issue #635](https://github.com/webcamoid/webcamoid/issues/250))
 
 ## Webcamoid 10.0.0
 
