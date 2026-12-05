@@ -15,6 +15,7 @@ Welcome to Webcamoid wiki!
 * [Managing the video sources](https://github.com/webcamoid/webcamoid/wiki/Managing-the-video-sources)
 * [Managing the audio devices](https://github.com/webcamoid/webcamoid/wiki/Managing-the-audio-devices)
 * [Configuring the canvas and output resolution](https://github.com/webcamoid/webcamoid/wiki/Configuring-the-canvas-and-output-resolution)
+* [Using the layout editor](https://github.com/webcamoid/webcamoid/wiki/Using-the-layout-editor)
 * [Adding video effects](https://github.com/webcamoid/webcamoid/wiki/Adding-video-effects)
 * [Taking photos](https://github.com/webcamoid/webcamoid/wiki/Taking-photos)
 * [Recording videos](https://github.com/webcamoid/webcamoid/wiki/Recording-videos)
