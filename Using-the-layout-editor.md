@@ -1,1 +1,3 @@
-**In progress**
+In Webcamoid, You can also reposition the element in the canvas, resize and rotate the sources, from **Main menu > Preferences > Video > Edit layout**. You can click on each source or use the combo box for selecting them, drag and drop for reposition them, double-click to switch between resize (square handles) and rotate (circle handles) modes, and use the handles for resize and rotation.
+
+![video_composition](img/layout/video_composition.png)
