@@ -21,6 +21,7 @@ Welcome to Webcamoid wiki!
 * [Recording videos](https://github.com/webcamoid/webcamoid/wiki/Recording-videos)
 * [Using the virtual camera](https://github.com/webcamoid/webcamoid/wiki/Using-the-virtual-camera)
 * [Using the network camera](https://github.com/webcamoid/webcamoid/wiki/Using-the-network-camera)
+* [Streaming to platforms](https://github.com/webcamoid/webcamoid/wiki/Streaming-to-platforms)
 * [Customizing the user interface](https://github.com/webcamoid/webcamoid/wiki/Customizing-the-user-interface)
 * [Customizing the plugins](https://github.com/webcamoid/webcamoid/wiki/Customizing-the-plugins)
 * [Configuring the updates](https://github.com/webcamoid/webcamoid/wiki/Configuring-the-updates)
