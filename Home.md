@@ -20,7 +20,6 @@ Welcome to Webcamoid wiki!
 * [Taking photos](https://github.com/webcamoid/webcamoid/wiki/Taking-photos)
 * [Recording videos](https://github.com/webcamoid/webcamoid/wiki/Recording-videos)
 * [Using the virtual camera](https://github.com/webcamoid/webcamoid/wiki/Using-the-virtual-camera)
-* [Virtual camera support](https://github.com/webcamoid/webcamoid/wiki/Virtual-camera-support)
 * [Customizing the user interface](https://github.com/webcamoid/webcamoid/wiki/Customizing-the-user-interface)
 * [Customizing the plugins](https://github.com/webcamoid/webcamoid/wiki/Customizing-the-plugins)
 * [Configuring the updates](https://github.com/webcamoid/webcamoid/wiki/Configuring-the-updates)
