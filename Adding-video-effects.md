@@ -17,3 +17,11 @@ By default, when you select an effect, it will replace the previous one, if you 
 In the same dialog you will you will find all available options fort he video effect. You can also modify the effect options once applied by pressing it in the effects panel.
 
 [![Effect options](img/video_effects/effect_options.png)](img/video_effects/effect_options.png)
+
+# Canvas effects
+
+**In progress**
+
+# Source effects
+
+**In progress**
