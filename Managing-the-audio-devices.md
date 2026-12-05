@@ -9,7 +9,7 @@ In the **Outputs** tab you will find all available audio outputs, in general, he
 
 # Audio sources
 
-In the **Sources** tab you will find all available audio sources, in general, here you will find the system microphones.
+In the **Sources** tab you will find all available audio sources, in general, here you will find the system microphones and the video sources that provides audio.
 
 [![Audio sources](img/audio_devices/audio_sources.png)](img/audio_devices/audio_sources.png)
 
