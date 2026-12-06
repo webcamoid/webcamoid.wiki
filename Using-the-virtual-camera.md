@@ -1,6 +1,6 @@
 The virtual feature allow you to create a fake device that other programs can detect it as a camera, so for example any video effect applied to the camera, screen, or video from Webcamoid, can be seen in those other programs.
 
-The virtual camera feature may not be available in all operating systems, and may not work with all programs. For example, **this feature is not available in Android and MacOs due to the operating system restrictions**, in Windows the virtual camera was reeplaced by the [network camera](Using-the-network-camera) which gives the same feature but much better.
+The virtual camera feature may not be available in all operating systems, and may not work with all programs. For example, **this feature is not available in Android and MacOs due to the operating system restrictions**, in Windows the virtual camera was reeplaced by the [network camera](Using-the-network-camera#using-the-network-camera-as-virtual-camera-in-windows) which gives the same feature but much better.
 
 Webcamoid 10.0.0 and higher requires [akvcam 2.0.0](https://github.com/webcamoid/akvcam) or [v4l2loopback](https://github.com/v4l2loopback/v4l2loopback) for this feature to work.
 
