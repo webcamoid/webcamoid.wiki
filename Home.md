@@ -23,7 +23,7 @@ Welcome to Webcamoid wiki!
 * [Using the network camera](https://github.com/webcamoid/webcamoid/wiki/Using-the-network-camera)
 * [Streaming to platforms](https://github.com/webcamoid/webcamoid/wiki/Streaming-to-platforms)
 * [Customizing the user interface](https://github.com/webcamoid/webcamoid/wiki/Customizing-the-user-interface)
-* [Customizing the plugins](https://github.com/webcamoid/webcamoid/wiki/Customizing-the-plugins)
+* [General options](https://github.com/webcamoid/webcamoid/wiki/General-options)
 * [Configuring the updates](https://github.com/webcamoid/webcamoid/wiki/Configuring-the-updates)
 * [Reporting bugs](https://github.com/webcamoid/webcamoid/wiki/Reporting-bugs)
 
