@@ -6,6 +6,7 @@ This is a list of what is considered more or less high priority in the project, 
 - Support simple virtual avatars (PngTuvers like).
 - Support scene modes.
 - Virtual backgrounds ([issue #635](https://github.com/webcamoid/webcamoid/issues/250))
+- ONVIF devices detection as sources.
 
 ## Webcamoid 12.0.0
 
