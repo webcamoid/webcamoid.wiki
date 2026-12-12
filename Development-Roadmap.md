@@ -7,6 +7,7 @@ This is a list of what is considered more or less high priority in the project, 
 - Support scene modes.
 - Virtual backgrounds ([issue #635](https://github.com/webcamoid/webcamoid/issues/250))
 - ONVIF devices detection as sources.
+- Allow loging to Youtube, Twitch, etc., from Webcamoid instead of copying the streaming keys manually.
 
 ## Webcamoid 12.0.0
 
