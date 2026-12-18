@@ -6,7 +6,11 @@ Remove the quarantine attribute of the pkg
 
 ```xattr -d com.apple.quarantine webcamoid-installer-mac-*.run```
 
-then install Webcamoid with
+Give execution permissions with
+
+```chmod +x ./webcamoid-installer-mac-*.run```
+
+Now install [Homebrew](https://brew.sh), and then install Webcamoid with
 
 ```./webcamoid-installer-mac-*.run```
 
